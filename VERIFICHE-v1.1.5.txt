@@ -1,0 +1,24 @@
+Verifiche locali v1.1.5
+
+140 test Python/API superati: regressioni delle versioni precedenti,
+fasce oltre 600 s e attraverso mezzanotte, impulsi lunghi, fasce consecutive,
+interblocco, pausa persistente, richieste duplicate, esclusione dei campioni
+in transito, blocco delle letture seriali, callback sospese, API autenticata,
+allarmi di assenza dati soppressi durante la pausa intenzionale, esportazione
+Excel con Rimescolamenti, errore di persistenza con uscite e dati sospesi.
+
+Verifica aggiuntiva: un rimescolamento 23:55–00:15 UTC compare nei fogli dei
+due giorni interessati, senza comparire nel giorno successivo.
+
+JavaScript: sintassi e DOM/canvas simulati; pulsanti, ombreggiature aria/acqua,
+pausa grigia, curve interrotte anche per pause brevi, grafici ADC e dettaglio
+adattivo conservati. Nessun campo HTML mantiene il massimo 600 s.
+
+Firmware compilato con C++ del Mac e interfacce hardware simulate:
+aria su GPA1/OLATA=2, bit GPA0 non attivato, durata 1 ora, scadenza programmata,
+consenso di 3 s anche nei frame di durata molto lunga, acquisizione MCU
+sospesa/riabilitata, nessuna riscrittura inutile durante rinnovi stabili.
+
+Non compilato con toolchain UNO Q; nessuna installazione o attuazione reale.
+Il controllo del registro GPIO non verifica il guasto di un MOSFET o il flusso.
+Verificare fisicamente OFF della valvola sul canale 1 prima dell'automatico.
